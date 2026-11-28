@@ -2,7 +2,7 @@
 
 An interactive HR salary analysis dashboard built with Excel, Power Pivot and DAX.
 
-![Dashboard]dashboard.png
+![Dashboard](dashboard.png)
 
 ## Overview
 Analysis of 500 employees across 7 departments and 7 locations, covering salary by experience, location, education, department, job title and gender.
@@ -18,5 +18,5 @@ Analysis of 500 employees across 7 departments and 7 locations, covering salary 
 - DAX
 
 ## Files
-- `HR Salary Analysis.xlsb`: the Excel workbook
+- `HR Salary Analysis.xlsx`: the Excel workbook
 - `dashboard.png`: dashboard screenshot
